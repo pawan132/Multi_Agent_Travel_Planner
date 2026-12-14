@@ -50,7 +50,7 @@ uvicorn app:app --reload --host 127.0.0.1 --port 8000
 
 4. Open the web UI
 
-Visit http://127.0.0.1:8000 in your browser to use the TripMate frontend.
+Visit http://127.0.0.1:8000 in your browser to use the Travel-Planner frontend.
 
 Running the MCP server (example)
 - The repository includes `custom_weather_mcp_server.py` as an example MCP server. Run it in a separate terminal if you want to experiment with custom adapters used by the demo.
@@ -72,14 +72,5 @@ Development notes
 - The project keeps synchronous convenience wrappers in `backend.py` while running an async FastAPI server — `nest_asyncio` is applied in `app.py` to allow the sync helpers to call async MCP helpers.
 - Tests are not included; to experiment, interact with the web UI or call the API endpoints directly.
 
-Contributing
-- Contributions are welcome. Please open issues or pull requests for bug fixes, documentation improvements, or new adapter examples.
 
-License
-- This repository follows the license in the `LICENSE` file.
 
-Acknowledgements
-- Built as a demonstration of LangGraph + MCP patterns with supervisor and guardrail concepts.
-
-Contact
-- For questions or suggestions, open an issue or contact the repository owner.
